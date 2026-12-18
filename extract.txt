@@ -1,0 +1,5 @@
+Agent Instructions:
+1. Fetch chart data from the exam platform.
+2. Parse the line chart to extract date codes mapped to whole-dollar integers for all 12 dates.
+3. Publish report.json containing the assignment ID and values to GitHub.
+4. Submit the public GitHub permalink of report.json.
